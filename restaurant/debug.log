@@ -1,0 +1,26 @@
+2026-06-09 16:49:55,919 - ERROR - name 'p' is not defined
+Traceback (most recent call last):
+  File "C:\Users\ASUS TUF\Documents\MOMO_Projects\restaurant\core\views.py", line 56, in index
+    p
+NameError: name 'p' is not defined
+2026-06-09 16:49:56,231 - ERROR - Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\ASUS TUF\Documents\MOMO_Projects\myenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ASUS TUF\Documents\MOMO_Projects\myenv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ASUS TUF\Documents\MOMO_Projects\restaurant\core\views.py", line 76, in index
+    'category':category,
+               ^^^^^^^^
+UnboundLocalError: cannot access local variable 'category' where it is not associated with a value
+2026-06-09 16:49:56,235 - ERROR - "GET / HTTP/1.1" 500 72322
+2026-06-09 16:50:34,947 - ERROR - name 'p' is not defined
+Traceback (most recent call last):
+  File "C:\Users\ASUS TUF\Documents\MOMO_Projects\restaurant\core\views.py", line 57, in index
+    p
+NameError: name 'p' is not defined
+2026-06-09 16:54:13,846 - ERROR - name 'p' is not defined
+Traceback (most recent call last):
+  File "C:\Users\ASUS TUF\Documents\MOMO_Projects\restaurant\core\views.py", line 57, in index
+    p
+NameError: name 'p' is not defined
