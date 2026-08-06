@@ -1,34 +1,18 @@
 # 🥟 Momo Restaurant
 
-A full-stack restaurant web application built with **Django** and **Bootstrap 5**, dedicated to authentic **Nepalese Momo** — exploring varieties, flavors, and everything in between.
-
----
+A full-stack restaurant web application built with Django and Bootstrap 5, dedicated to authentic Nepalese Momo — exploring varieties, flavors, and everything in between.
 
 ## 🌐 Live Demo
 
-🔗 [https://myrestaurant.pythonanywhere.com](https://myrestaurant.pythonanywhere.com)
-
----
-
-## 📸 Screenshots
-
-> _Add screenshots of your project here_
-
-| Home Page | Menu | Contact |
-|-----------|------|---------|
-| ![home](screenshots/home.png) | ![menu](screenshots/menu.png) | ![contact](screenshots/contact.png) |
-
----
+🔗 [myrestaurant.pythonanywhere.com](https://myrestaurant.pythonanywhere.com)
 
 ## 📌 About the Project
 
-**Momo Restaurant** is a restaurant-themed full-stack web application showcasing authentic Nepalese momo. The site features a dynamic menu with category filtering, user authentication, image uploads for each dish, and a contact form for visitors.
+Momo Restaurant is a restaurant-themed full-stack web application showcasing authentic Nepalese momo. The site features a dynamic menu with category filtering, user authentication, image uploads for each dish, and a contact form for visitors.
 
-> _"Bringing authentic Nepalese flavors to your table since 2008."_
+> "Bringing authentic Nepalese flavors to your table since 2008."
 
-Built as a full-stack portfolio project covering real-world concepts like authentication, image handling, category filtering, and dynamic content management — all deployed live on PythonAnywhere.
-
----
+Built as a full-stack portfolio project covering real-world concepts like authentication, image handling, category filtering, and dynamic content management — deployed live on PythonAnywhere.
 
 ## ✨ Features
 
@@ -41,30 +25,26 @@ Built as a full-stack portfolio project covering real-world concepts like authen
 - 📱 **Fully Responsive** — Mobile-friendly UI using Bootstrap 5
 - 🌍 **Live Deployed** — Hosted on PythonAnywhere
 
----
-
 ## 🍽️ Menu Highlights
 
 | Item | Category | Price |
-|------|----------|-------|
+|---|---|---|
 | Veg C Momo | Veg | रु 120 |
 | Chicken Chilly Momo | Chicken | रु 170 |
 | Pork Chilly Momo | Pork | रु 190 |
 | Buff Chilly Momo | Buff | रु 190 |
 
----
-
 ## 🛠️ Tech Stack
 
 | Layer | Technology |
-|-------|------------|
+|---|---|
 | Frontend | HTML5, CSS3, JavaScript, Bootstrap 5 |
 | Backend | Python, Django |
-| Database | PostgreSQL |
+| Database | SQLite |
 | Auth | Django built-in authentication |
 | Deployment | PythonAnywhere |
 
----
+> **Note on database:** SQLite is used here instead of PostgreSQL because PythonAnywhere's free tier doesn't provide a managed PostgreSQL service — SQLite works well for a project at this scale and keeps deployment simple within the free-tier constraints.
 
 ## ⚙️ Getting Started
 
@@ -87,22 +67,18 @@ python manage.py migrate
 python manage.py runserver
 ```
 
-Visit → [http://127.0.0.1:8000](http://127.0.0.1:8000)
+Visit → http://127.0.0.1:8000
 
----
+## 🚀 Deployment
+
+Deployed on [PythonAnywhere](https://www.pythonanywhere.com), using SQLite as the database and PythonAnywhere's built-in static/media file serving.
 
 ## 🙋 Author
 
 **Rajesh Pachhai**
-- GitHub: [@Rajeshpachhai10](https://github.com/Rajeshpachhai10)
-- Live Site: [myrestaurant.pythonanywhere.com](https://myrestaurant.pythonanywhere.com)
-
----
+GitHub: [@Rajeshpachhai10](https://github.com/Rajeshpachhai10)
+Live Site: [myrestaurant.pythonanywhere.com](https://myrestaurant.pythonanywhere.com)
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-> Built with ❤️ and lots of 🥟 — _Taste the Himalayas_
+This project is open source and available under the MIT License.
